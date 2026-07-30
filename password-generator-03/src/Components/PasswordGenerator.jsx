@@ -84,6 +84,7 @@ export const PasswordGenerator = () => {
             onChange={() => setCharChecker((prev) => !prev)}
           />
           Character
+          <button className="p-4 text-2xl">Generate</button>
         </div>
       </div>
     </div>
